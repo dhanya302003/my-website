@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Circuit Debugging</title>
+    <style>
+        body.tech-bg {
+            font-family: "Times New Roman", Times, serif;
+            margin: 0;
+            padding: 0;
+            background: url('https://static.vecteezy.com/system/resources/thumbnails/040/757/110/large/plexus-technology-abstract-line-background-video.jpg') no-repeat center center fixed;
+            background-size: cover;
+            color: #fff;
+        }
+
+        /* Main heading */
+        .main-heading {
+            text-align: center;
+            font-size: 60px;
+            font-weight: bold;
+            padding: 50px 20px 20px 20px;
+            text-shadow: 2px 2px 6px rgba(0,0,0,0.2);
+        }
+
+        /* Container for content and image */
+        .container {
+            display: flex;
+            flex-wrap: wrap;
+            max-width: 1200px;
+            margin: 0 auto 50px auto;
+            padding: 20px;
+            background: rgba(0,0,0,0.5); /* semi-transparent */
+            border-radius: 15px;
+        }
+
+        /* Left content */
+        .content {
+            flex: 1;
+            min-width: 300px;
+            padding: 20px;
+            box-sizing: border-box;
+        }
+
+        h2, h3, h4 {
+            margin-top: 10px;
+            margin-bottom: 15px;
+        }
+
+        ul {
+            margin-left: 20px;
+            margin-bottom: 15px;
+        }
+
+        .do-dont {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .do-dont div {
+            flex: 1;
+        }
+
+        .btn {
+            display: inline-block;
+            background-color: #1a73e8;
+            color: white;
+            padding: 10px 20px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-size: 16px;
+            margin-top: 10px;
+        }
+
+        .btn:hover {
+            background-color: #155bb5;
+        }
+
+        /* Right image */
+        .image-side {
+            flex: 1;
+            min-width: 300px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+
+        .image-side img {
+            width: 100%;
+            max-width: 500px;
+            border-radius: 10px;
+            object-fit: cover;
+        }
+
+        /* Responsive */
+        @media (max-width: 900px) {
+            .container {
+                flex-direction: column;
+                align-items: center;
+            }
+            .main-heading {
+                font-size: 50px;
+            }
+        }
+    </style>
+</head>
+<body class="tech-bg">
+
+<!-- Main heading -->
+<div class="main-heading">CIRCUIT DEBUGGING</div>
+
+<!-- Content and image side by side -->
+<div class="container">
+    <!-- Left Content -->
+    <div class="content">
+        <p><b>Date:</b> 16 April 2026</p>
+        <p><b>Venue:</b> ECE Lab</p>
+
+        <h2>Circuit Competition Details</h2>
+
+        <h3>Round 1 - Prelims</h3>
+        <ul>
+            <li>Prelims: 40 questions in 40 minutes for 50 marks.</li>
+            <li>Scoring: (1×30) + (2×10) = 50 marks.</li>
+            <li>Level: Easy → Moderate.</li>
+        </ul>
+
+        <h3>Round 2 - Fix Me</h3>
+        <ul>
+            <li>Spot and correct errors in circuits.</li>
+            <li>Minimum 2 implementation + 2 conventional errors required.</li>
+            <li>Max marks: 20 | Duration: 30 mins | Scope: OP-Amps, Transistors, Diodes, Analog Devices.</li>
+            <li>Level: Moderate.</li>
+        </ul>
+
+        <h3>Round 3 - Circuit Design & Implementation</h3>
+        <ul>
+            <li>Design and implement incomplete circuits correctly.</li>
+            <li>Time: 30 mins for design + 30 mins for implementation.</li>
+            <li>Preference for teams completing successfully in less time.</li>
+            <li>Scope: Digital & Analog circuits.</li>
+        </ul>
+
+        <div class="do-dont">
+            <div>
+                <h4>Do’s</h4>
+                <ul>
+                    <li>Carry only calculators & pens (rough sheets provided).</li>
+                    <li>College ID is compulsory.</li>
+                </ul>
+            </div>
+            <div>
+                <h4>Don’ts</h4>
+                <ul>
+                    <li>No mobiles or other gadgets.</li>
+                    <li>Don’t keep circuits ON for long periods.</li>
+                </ul>
+            </div>
+        </div>
+
+        <h4>Registration Fee: ₹200</h4>
+        <a href="https://docs.google.com/forms/d/e/1FAIpQLSeMdFU_i83EPrwXMFMHYnBnFYLzbXXFBTctn6kuihA55MTjeQ/viewform" class="btn">Register Now</a>
+    </div>
+
+    <!-- Right Image -->
+    <div class="image-side">
+        <img src="images/circuit debugging.jpeg" alt="Circuit Debugging">
+    </div>
+</div>
+
+</body>
+</html>

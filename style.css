@@ -1,0 +1,191 @@
+/* COMMON STYLE */
+
+body{
+    margin:0;
+    padding:0;
+    font-family:"Times New Roman", Times, serif;
+    text-align:center;
+    color:white;
+    min-height:100vh;
+}
+
+/* MAIN PAGE BACKGROUND */
+
+.main-bg{
+    background:
+    linear-gradient(rgba(0,0,0,0.1),rgba(0,0,0,0.1)),
+    url("https://image.slidesdocs.com/responsive-images/background/website-dark-technology-line-powerpoint-background_3c50336caf__960_540.jpg");
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+    min-height:100vh;
+}
+
+/* TECHNICAL EVENTS BACKGROUND */
+
+.tech-bg{
+    background:
+    linear-gradient(rgba(0,0,0,0.2),rgba(0,0,0,0.2)),
+    url("https://i.pinimg.com/originals/36/e4/d0/36e4d0b856694fc471344b644a1dd6e4.gif");
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+    min-height:100vh;
+}
+
+/* NON TECHNICAL EVENTS BACKGROUND */
+
+.nontech-bg{
+    background:
+    linear-gradient(rgba(0,0,0,0.15),rgba(0,0,0,0.15)),
+    url("https://cdn.vectorstock.com/i/1000v/54/69/elegant-golden-stage-diagonal-glowing-vector-45355469.jpg");
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+    min-height:100vh;
+}
+
+/* PAGE TITLES */
+
+.page-title{
+    font-size:45px;
+    margin-top:50px;
+}
+
+/* EVENT LIST CONTAINER */
+
+.events-list{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    gap:20px;
+    width:350px;
+    margin:40px auto;
+    background:rgba(0,0,0,0.45);
+    padding:30px;
+    border-radius:12px;
+    backdrop-filter:blur(6px);
+}
+
+/* EVENT LINKS */
+
+.events-list a{
+    text-decoration:none;
+    width:100%;
+}
+
+/* BUTTON STYLE */
+
+.btn{
+    width:100%;
+    padding:14px;
+    font-size:20px;
+    border:2px solid white;
+    background:transparent;
+    color:white;
+    cursor:pointer;
+    border-radius:8px;
+    font-family:"Times New Roman", Times, serif;
+}
+
+/* BUTTON HOVER */
+
+.btn:hover{
+    background:rgba(255,255,255,0.2);
+    box-shadow:0 0 10px cyan;
+}
+
+/* MAIN EVENT TITLE */
+
+.event{
+    font-size:60px;
+    color:#00ffff;
+    text-shadow:0 0 10px cyan;
+}
+
+/* HEADINGS */
+
+h1{
+    font-size:40px;
+}
+
+h2{
+    font-size:26px;
+}
+
+/* LOGOS */
+
+.logo{
+    width:120px;
+    margin-bottom:20px;
+}
+
+/* POSTER STYLE */
+
+.poster{
+    width:300px; /* reduced size from 420px */
+    max-width:350px; /* won't get too big on large screens */
+    border-radius:12px;
+    box-shadow:0 0 20px rgba(0,0,0,0.8);
+    transition:0.3s;
+}
+
+/* POSTER HOVER EFFECT */
+
+.poster:hover{
+    transform:scale(1.03);
+}
+
+/* EVENT PAGE LAYOUT (RULES LEFT - POSTER RIGHT) */
+
+.event-container{
+    display:flex;
+    justify-content:center;
+    align-items:flex-start;
+    gap:60px;
+    margin-top:40px;
+    padding:40px;
+    flex-wrap:wrap;
+}
+
+/* RULES BOX */
+
+.rules{
+    max-width:420px;
+    text-align:left;
+    background:rgba(0,0,0,0.45);
+    padding:25px;
+    border-radius:12px;
+    backdrop-filter:blur(6px);
+}
+
+/* RULES LIST */
+
+.rules ul{
+    line-height:1.8;
+    font-size:18px;
+}
+
+/* POSTER SECTION */
+
+/* POSTER STYLE */
+.poster{
+    width:350px;      /* slightly larger than before */
+    max-width:380px;  /* prevents it from being too big on large screens */
+    border-radius:12px;
+    box-shadow:0 0 20px rgba(0,0,0,0.8);
+    transition:0.3s;
+}
+
+/* POSTER HOVER EFFECT */
+.poster:hover{
+    transform:scale(1.03);
+}
+
+/* MOBILE RESPONSIVE */
+@media (max-width:900px){
+    .poster{
+        width:60%;     /* bigger on mobile to match rules box */
+        max-width:350px;
+    }
+}

@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Technical Quiz</title>
+    <style>
+        /* GENERAL STYLE */
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: "Times New Roman", Times, serif;
+            color: white;
+            min-height: 100vh;
+            background: url('https://static.vecteezy.com/system/resources/thumbnails/040/757/110/large/plexus-technology-abstract-line-background-video.jpg') no-repeat center center fixed;
+            background-size: cover;
+        }
+
+        h1 {
+            text-align: center;
+            font-size: 3em;
+            margin-top: 30px;
+            text-shadow: 2px 2px 5px black;
+        }
+
+        .main-content {
+            display: flex;
+            justify-content: space-between;
+            max-width: 1000px;
+            margin: 40px auto;
+            flex-wrap: wrap;
+        }
+
+        /* LEFT COLUMN: DETAILS + RULES */
+        .left {
+            max-width: 450px;
+            font-size: 1.2em;
+            line-height: 1.8em;
+            text-shadow: 1px 1px 3px black;
+        }
+
+        .left b {
+            color: #FFD700;
+        }
+
+        .left h2 {
+            margin-top: 30px;
+            font-size: 2em;
+            text-shadow: 2px 2px 5px black;
+        }
+
+        .left ul {
+            list-style-type: square;
+            padding-left: 20px;
+        }
+
+        /* RIGHT COLUMN: POSTER */
+        .right img {
+            max-width: 400px;
+            border-radius: 10px;
+            box-shadow: 0 0 15px black;
+        }
+
+        /* REGISTER BUTTON */
+        .btn {
+            display: block;
+            margin: 20px 0;
+            padding: 12px 25px;
+            font-size: 1.2em;
+            background-color: #1E90FF;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background-color: #104E8B;
+        }
+
+        @media (max-width: 900px) {
+            .main-content {
+                flex-direction: column;
+                align-items: center;
+            }
+            .left, .right img {
+                max-width: 90%;
+                text-align: center;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>TECHNICAL QUIZ</h1>
+
+    <div class="main-content">
+        <!-- LEFT COLUMN -->
+        <div class="left">
+            <p><b>Date:</b> 16 April 2026</p>
+            <p><b>Venue:</b> Seminar Hall</p>
+            <p><b>Registration Fee:</b> ₹200</p>
+
+            <h2>Rules</h2>
+            <ul>
+                <li>Each team must have 2 members.</li>
+                <li>Participants must carry their college ID cards.</li>
+                <li>No smart gadgets or electronic devices are allowed.</li>
+                <li>The quiz consists of 3 rounds: Preliminary, Technical, and Rapid Fire.</li>
+                <li>The final decision rests with the quiz master.</li>
+                <li>Maintain decorum and follow the instructions of the organizers.</li>
+            </ul>
+
+            <a href="https://docs.google.com/forms/d/e/1FAIpQLSdlgBRyO3zXpQDBfZHW1WD84_R7KL3CK6YHZJKKSq1sU2fGgA/viewform">
+                <button class="btn">Register Now</button>
+            </a>
+        </div>
+
+        <!-- RIGHT COLUMN -->
+        <div class="right">
+            <img src="images/quiz.jpeg" alt="Technical Quiz Poster">
+        </div>
+    </div>
+
+</body>
+</html>
